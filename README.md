@@ -1,32 +1,32 @@
 # Student Grade Manager
 
-Aplicacao de linha de comando em Python para cadastrar estudantes, registrar notas e acompanhar o desempenho da turma. Os dados ficam salvos localmente em JSON, e a lista de estudantes pode ser exportada para CSV.
+A command-line Python application for registering students, recording grades, and tracking class performance. Data is stored locally in JSON, and the student list can be exported to CSV.
 
-## Funcionalidades
+## Features
 
-- Cadastro de estudantes, sem nomes vazios ou duplicados.
-- Registro de notas entre **0 e 20**.
-- Calculo da media e situacao de cada estudante. A media minima para aprovacao e **10**.
-- Listagem dos estudantes e suas medias.
-- Ranking por media, da maior para a menor.
-- Estatisticas da turma: media e mediana das medias individuais, desvio-padrao populacional e taxa de aprovacao.
-- Exportacao dos estudantes para um arquivo CSV separado por ponto e virgula.
-- Persistencia dos dados em `students.json` ao selecionar a opcao de sair.
+- Register students without empty or duplicate names.
+- Record grades between **0 and 20**.
+- Calculate each student's average and status. The minimum passing average is **10**.
+- List students and their averages.
+- Rank students by average from highest to lowest.
+- Show class statistics: average and median of individual averages, population standard deviation, and pass rate.
+- Export students to a semicolon-separated CSV file.
+- Persist data in `students.json` when the exit option is selected.
 
-## Requisitos
+## Requirements
 
 - Python 3
-- Nenhuma dependencia externa: o programa usa apenas a biblioteca padrao do Python.
+- No external dependencies: the program uses only the Python standard library.
 
-## Como executar
+## How to Run
 
-Clone o repositorio e entre na pasta do projeto. Em seguida, execute:
+Clone the repository and enter the project folder. Then run:
 
 ```bash
 python3 student-grade--manager.py
 ```
 
-No Windows, se `python3` nao estiver disponivel, use:
+On Windows, if `python3` is unavailable, use:
 
 ```bash
 python student-grade--manager.py
@@ -44,16 +44,16 @@ python student-grade--manager.py
 0 - Save and exit
 ```
 
-O menu e exibido em ingles no programa. Para adicionar uma nota, informe o nome do estudante e um valor entre 0 e 20. Valores com virgula decimal, como `15,5`, tambem sao aceitos.
+The menu is displayed in English in the program. To add a grade, enter the student's name and a value between 0 and 20. Decimal comma values, such as `15,5`, are also accepted.
 
-## Arquivos gerados
+## Generated Files
 
-- `students.json`: criado ou atualizado ao escolher `0 - Save and exit`. Cada estudante e armazenado com sua lista de notas.
-- `grades.csv`: criado ou substituido ao escolher `6 - Export to CSV`. O arquivo inclui nome, quantidade de notas, media e situacao; estudantes sem notas tambem aparecem na exportacao.
+- `students.json`: created or updated when selecting `0 - Save and exit`. Each student is stored with their grade list.
+- `grades.csv`: created or replaced when selecting `6 - Export to CSV`. The file includes the name, grade count, average, and status; students without grades are also included in the export.
 
-Os arquivos sao gravados no diretorio em que o programa foi iniciado. As estatisticas consideram a media individual de cada estudante que possui notas.
+Files are written in the directory where the program was started. Statistics consider the individual average of each student who has grades.
 
-## Estrutura do projeto
+## Project Structure
 
 ```text
 student-grade-manager/
